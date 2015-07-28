@@ -9,6 +9,6 @@ Welcome to the beansoup-wsn wiki!
 
 # Getting Started
 
-*what is beansoup?
-*beansoup protocol stack
+* What is beansoup?
+* Beansoup protocol stack
 
